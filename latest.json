@@ -3,7 +3,7 @@
   "download": "https://discord.com/channels/1546426739369058354/1583146633623904346",
   "versions": [
     {
-      "version": "1.3.5",
+      "version": "1.3.7",
       "minecraft": [
         "26.4.1",
         "26.4",
@@ -11,7 +11,40 @@
         "26.2",
         "26.1.2"
       ],
-      "notes": "魔力水晶和魔法武器的圖示上顯示星數（改名也騙不了）；新增迷宮掉落物高亮、精英怪的弱點和抗性、關閉迷霧；低血量換圖騰更快；武器傷害重新實測、技能演示有音效，迷宮圖鑑有網頁版"
+      "notes": "新增開箱機率：實際開了 80 萬個迷宮寶箱的統計，網頁版也有；一鍵更新後會先讓你看完更新內容。1.3.6 起還有一鍵更新、掉落紀錄、水晶綁定武器、第 35 層撤離點指引",
+      "changes": "## 🧭 MyCompass 1.3.7\n-# 2026/12/30・Minecraft 26.4.1／26.4／26.3／26.2／26.1.2\n- **新功能：開箱機率，實際開了 80 萬個迷宮寶箱統計出來的**（按「其它」→「迷宮圖鑑」→「開箱機率」）\n  - **一般、稀有、傳說、神話**寶箱各開 20 萬個，看得到一星到五星的武器和水晶機率各是多少、**平均幾箱會有一件**\n  - **每一把武器、每一種水晶**在每種寶箱的機率都有，可以搜尋名字、屬性\n  - 「全能魔力水晶」多難開、麵包和終界珍珠等其它掉落物、第 1 層和第 35 層差在哪裡，也都寫了\n  - 「武器圖鑑」裡每把武器、每種水晶的頁面，也會寫**哪種寶箱會開出它**\n  - 網頁版也有，手機就能查：https://twstarshine.github.io/mycompass-codex/\n  -# 在貓域測試服單人測的，不是官方資料；貓域之後調整時，機率可能會改變。\n- **一鍵更新後，會先讓你看完更新內容**\n  - 按「**立即更新**」後會打開更新內容：從你原本的版本到最新版，**中間每一版改了什麼都有**，看到最後就能關\n  - 看的時候在背景下載，不用另外等\n  - 看到一半被打，會馬上收起來讓你先應付，回到標題畫面時再打開\n- **「看更新內容」的按鈕變明顯了**（按「其它」→「關於」），改成一整行的金色大按鈕",
+      "files": {
+        "26.4.1": {
+          "url": "https://github.com/twstarshine/mycompass-updates/releases/download/v1.3.7/mycompass-1.3.7-mc26.4.1.jar",
+          "size": 1799263,
+          "sha256": "d6fb0a1ec1226061134f00ef0d195bec99a744173d6f870cec2b223960630ba8",
+          "sign": "p8tktohPSVwa/IonkJel6tbe+Z0dir+ToRgueyt2r9oOJ6wGvSWNsPxDYZIDV6XbFOxy0stHvS7VxKmafGuGBQ=="
+        },
+        "26.4": {
+          "url": "https://github.com/twstarshine/mycompass-updates/releases/download/v1.3.7/mycompass-1.3.7-mc26.4.jar",
+          "size": 1799261,
+          "sha256": "ef020e1019c5166e8c5878b397fbbff2402280f9bff999c784b15ab12b816237",
+          "sign": "YToe4Uv87gBE1BaAcZT7gh8/RinlyP1VUefFs9VbVXnpDeT/9WH3jgW8caCZvMfIfes6AzDHI7auSWeAuJA3Bg=="
+        },
+        "26.3": {
+          "url": "https://github.com/twstarshine/mycompass-updates/releases/download/v1.3.7/mycompass-1.3.7-mc26.3.jar",
+          "size": 1799380,
+          "sha256": "feaa7815fbe72e3842344ca484a68edfb176be70c8367b88ac9949aeec0a94cc",
+          "sign": "/HEbgWhBEwVIkyNMe59qzw1XBQxBSzuaFmDT6rMhIwK40T7Oz1Q2elNgtyZjW4dMQn0V18xujS1QvD+zfnibBQ=="
+        },
+        "26.2": {
+          "url": "https://github.com/twstarshine/mycompass-updates/releases/download/v1.3.7/mycompass-1.3.7-mc26.2.jar",
+          "size": 1799512,
+          "sha256": "67e676cd0482f61fc4d0a3a9e88b8df501444d4e72c99867b3b03ef09d900541",
+          "sign": "XgepRUF1eT6uaIMHik0rMFMhpTeow/s8w73MfQYlw+790/aXlvcnkhQT4Mi9FtCfrxIUzVAoKLFfAhCAnDlIDw=="
+        },
+        "26.1.2": {
+          "url": "https://github.com/twstarshine/mycompass-updates/releases/download/v1.3.7/mycompass-1.3.7-mc26.1.2.jar",
+          "size": 1798631,
+          "sha256": "3f79125c76933c4d16d3a5a06bcb7383781de408bea2946dbabc9d1d784243c2",
+          "sign": "AOcYT4cuxoUVyp5+NtqcubtzH+7saj6qFR17QbQ8WQy1EQW70qNc4pcEYK1LgE1FTnlEn18Je02k2KmSD5tKDw=="
+        }
+      }
     }
   ]
 }
